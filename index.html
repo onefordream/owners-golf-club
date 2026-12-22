@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OWNERS GOLF CLUB｜経営者限定・完全審査制の会員制ゴルフコミュニティ</title>
+<meta name="description" content="経営者がゴルフを通じて繋がり、集まり、輪を広め人生を楽しむ場所。経営者・代表取締役・CEO・法人オーナー対象、完全審査制の会員制ゴルフ＆ビジネスコミュニティ。2027年3月始動、第一募集の事前登録受付中。">
+<style>
+  :root{
+    --green:#0E3B2E;
+    --green-dark:#092A20;
+    --gold:#C6A15B;
+    --ivory:#FAF7F0;
+    --sage:#E9EDE4;
+    --ink:#1E2420;
+    --muted:#5A655E;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;
+    color:var(--ink);
+    background:var(--ivory);
+    line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sans{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;}
+  img{max-width:100%;height:auto;display:block;}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:var(--green);
+    color:#fff;
+    text-align:center;
+    padding:64px 20px 72px;
+  }
+  .hero .logo{width:min(300px,72vw);margin:0 auto 36px;}
+  .hero .eyebrow{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    letter-spacing:.35em;
+    font-size:12px;
+    color:var(--gold);
+    margin-bottom:28px;
+  }
+  .hero h1{
+    font-size:clamp(26px,6vw,44px);
+    font-weight:600;
+    line-height:1.7;
+    letter-spacing:.06em;
+    margin-bottom:32px;
+  }
+  .hero .sub{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-size:14px;
+    line-height:2.1;
+    color:#E8E4D8;
+    max-width:640px;
+    margin:0 auto 40px;
+  }
+  .launch-badge{
+    display:inline-block;
+    border:1px solid var(--gold);
+    color:var(--gold);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-size:13px;
+    letter-spacing:.2em;
+    padding:8px 22px;
+    margin-bottom:40px;
+  }
+  .cta{
+    display:inline-block;
+    background:var(--gold);
+    color:var(--green-dark);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-weight:700;
+    font-size:16px;
+    letter-spacing:.08em;
+    text-decoration:none;
+    padding:18px 44px;
+  }
+  .cta-note{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-size:12px;
+    color:#B9C4BC;
+    margin-top:16px;
+  }
+
+  /* ---------- SECTION COMMON ---------- */
+  section{padding:72px 0;}
+  .sec-head{text-align:center;margin-bottom:48px;}
+  .sec-eyebrow{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    letter-spacing:.35em;
+    font-size:11px;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  .sec-title{font-size:clamp(22px,4.5vw,30px);font-weight:600;letter-spacing:.05em;}
+  .sec-lead{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-size:14px;
+    color:var(--muted);
+    line-height:2.1;
+    max-width:680px;
+    margin:20px auto 0;
+  }
+
+  .bg-white{background:#fff;}
+  .bg-ivory{background:var(--ivory);}
+  .bg-sage{background:var(--sage);}
+  .bg-green{background:var(--green);color:#fff;}
+  .bg-green .sec-lead{color:#C9D2CB;}
+
+  /* ---------- ABOUT ---------- */
+  .about-points{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:#D8DCD2;
+    border:1px solid #D8DCD2;
+  }
+  .about-point{background:#fff;padding:32px 24px;text-align:center;}
+  .about-point .pt-title{
+    font-size:17px;font-weight:600;margin-bottom:12px;color:var(--green);
+  }
+  .about-point .pt-text{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-size:13px;color:var(--muted);line-height:2;
+  }
+  @media (max-width:720px){.about-points{grid-template-columns:1fr;}}
+
+  /* ---------- BENEFITS ---------- */
+  .benefits{border-top:1px solid #D8DCD2;}
+  .benefit{
+    display:flex;
+    gap:24px;
+    padding:26px 8px;
+    border-bottom:1px solid #D8DCD2;
+    align-items:baseline;
+  }
+  .benefit .num{
+    font-size:26px;
+    color:var(--gold);
+    min-width:52px;
+    letter-spacing:.05em;
+  }
+  .benefit .b-title{font-size:17px;font-weight:600;margin-bottom:4px;}
+  .benefit .b-text{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-size:13px;color:var(--muted);line-height:1.95;
+  }
+
+  /* ---------- PRICE ---------- */
+  .price-box{
+    border:1px solid var(--gold);
+    max-width:640px;
+    margin:0 auto;
+    padding:40px 32px;
+    text-align:center;
+  }
+  .price-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    padding:14px 4px;
+    border-bottom:1px solid rgba(198,161,91,.35);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+  }
+  .price-row:last-of-type{border-bottom:none;}
+  .price-row .label{font-size:14px;letter-spacing:.1em;}
+  .price-row .value{font-size:24px;font-weight:700;}
+  .price-row .value small{font-size:12px;font-weight:400;color:#C9D2CB;}
+  .price-note{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-size:13px;color:#E8E4D8;margin-top:24px;line-height:2;
+  }
+
+  /* ---------- FLOW ---------- */
+  .flow{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:1px;
+    background:#D8DCD2;
+    border:1px solid #D8DCD2;
+  }
+  .flow-step{background:#fff;padding:28px 20px;text-align:center;}
+  .flow-step .step-num{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-size:11px;letter-spacing:.3em;color:var(--gold);margin-bottom:10px;
+  }
+  .flow-step .step-title{font-size:16px;font-weight:600;margin-bottom:8px;color:var(--green);}
+  .flow-step .step-text{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-size:12px;color:var(--muted);line-height:1.95;
+  }
+  @media (max-width:720px){.flow{grid-template-columns:1fr 1fr;}}
+
+  /* ---------- RECRUIT ---------- */
+  .recruit-box{text-align:center;}
+  .recruit-facts{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-size:15px;
+    line-height:2.4;
+    margin-bottom:36px;
+  }
+  .recruit-facts strong{color:var(--gold);font-size:17px;}
+  .fineprint{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+    font-size:12px;color:#B9C4BC;line-height:2;margin-top:20px;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    background:var(--green-dark);
+    color:#B9C4BC;
+    text-align:center;
+    padding:48px 20px 40px;
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans",sans-serif;
+  }
+  footer .f-logo{width:180px;margin:0 auto 24px;}
+  footer .f-name{font-size:13px;letter-spacing:.15em;color:#E8E4D8;margin-bottom:8px;}
+  footer .f-note{font-size:11px;line-height:2;}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <img class="logo" src="owners-logo-official-outline.png" alt="OWNERS GOLF CLUB">
+  <div class="eyebrow">MEMBERS ONLY GOLF COMMUNITY</div>
+  <h1>経営者がゴルフを通じて<br>繋がり、集まり、輪を広め<br>人生を楽しむ場所</h1>
+  <p class="sub">経営者・代表取締役・CEO・法人オーナーの方を対象とした、完全審査制の会員制ゴルフ＆ビジネスコミュニティです。毎月、関西と関東でゴルフイベントを開催し（名門コース中心・原則キャディ付き）、ゴルフから自然に生まれる交流と、経営の学びの場を目指します。</p>
+  <div class="launch-badge">2027年3月 始動</div>
+  <br>
+  <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLScy8_MtNw0GPd28hDa8NFsM5yuaA4tcOXJ2Ux4GaMAbkubZMQ/viewform">第一募集 事前登録はこちら</a>
+  <div class="cta-note">事前登録の締切は2027年1月10日（日）です</div>
+</header>
+
+<!-- ABOUT -->
+<section class="bg-white">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">ABOUT</div>
+      <div class="sec-title">ゴルフが主役の、<span style="white-space:nowrap">経営者だけの場所</span></div>
+      <p class="sec-lead">主役はあくまでゴルフです。同じフィールドでプレーする時間の中から、経営者同士の繋がりが自然に生まれる。そんなコミュニティを目指しています。</p>
+    </div>
+    <div class="about-points">
+      <div class="about-point">
+        <div class="pt-title">完全審査制</div>
+        <div class="pt-text">対象は経営者・代表取締役・CEO・法人オーナーの方のみ。安心して集まれる場を守るため、入会には審査があります。</div>
+      </div>
+      <div class="about-point">
+        <div class="pt-title">毎月のゴルフイベント</div>
+        <div class="pt-text">2027年3月から、関西・関東で毎月開催。名門コースを中心に、原則キャディ付きでプレーします。</div>
+      </div>
+      <div class="about-point">
+        <div class="pt-title">経営の学び</div>
+        <div class="pt-text">プロや専門家を招く会員限定の講習会など、ゴルフと経営の両方を深める機会を用意します。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="bg-ivory">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">MEMBER BENEFITS</div>
+      <div class="sec-title">会員特典</div>
+      <p class="sec-lead">月額2,980円（税抜）で、これだけ利用できる。</p>
+    </div>
+    <div class="benefits">
+      <div class="benefit"><div class="num">01</div><div><div class="b-title">経営者交流会コンペ</div><div class="b-text">毎月、関西・関東で開催する会員限定のゴルフイベントです。</div></div></div>
+      <div class="benefit"><div class="num">02</div><div><div class="b-title">プロ・専門家に学ぶ</div><div class="b-text">プロゴルファーや各分野の専門家を招く、会員限定の講習会です。</div></div></div>
+      <div class="benefit"><div class="num">03</div><div><div class="b-title">会員優待</div><div class="b-text">提携ゴルフ場・施設を会員優待でご利用いただけます。</div></div></div>
+      <div class="benefit"><div class="num">04</div><div><div class="b-title">スポンサー参加</div><div class="b-text">会員企業によるスポンサー参加の機会があります。</div></div></div>
+      <div class="benefit"><div class="num">05</div><div><div class="b-title">経営者同士の交流</div><div class="b-text">ゴルフを通じて生まれる、経営者同士の自然な交流の場です。</div></div></div>
+      <div class="benefit"><div class="num">06</div><div><div class="b-title">自社のPR</div><div class="b-text">会員のお店・事業を紹介する「OWNERS MALL」に掲載できます。</div></div></div>
+      <div class="benefit"><div class="num">07</div><div><div class="b-title">ビジネスマッチング</div><div class="b-text">会員同士の事業の繋がりを後押しします。</div></div></div>
+      <div class="benefit"><div class="num">08</div><div><div class="b-title">会員限定コミュニティ</div><div class="b-text">会員だけが参加できる限定コミュニティです。</div></div></div>
+      <div class="benefit"><div class="num">09</div><div><div class="b-title">会員証・ネームプレート</div><div class="b-text">会員証と、イベントで使うネームプレートをお渡しします。</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section class="bg-green">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">PRICE</div>
+      <div class="sec-title">料金</div>
+    </div>
+    <div class="price-box">
+      <div class="price-row"><span class="label">入会金</span><span class="value">10,000円 <small>（税抜）</small></span></div>
+      <div class="price-row"><span class="label">月会費</span><span class="value">2,980円 <small>（税抜）</small></span></div>
+      <p class="price-note">月会費は今後も値上げしません。<br>伸ばし方は、値上げではなく会員数と周辺の充実で作ります。</p>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="bg-sage">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-eyebrow">FLOW</div>
+      <div class="sec-title">第一募集の流れ</div>
+    </div>
+    <div class="flow">
+      <div class="flow-step"><div class="step-num">STEP 1</div><div class="step-title">事前登録</div><div class="step-text">フォームからご登録ください。締切は2027年1月10日（日）です。</div></div>
+      <div class="flow-step"><div class="step-num">STEP 2</div><div class="step-title" style="white-space:nowrap">審査・結果のご連絡</div><div class="step-text">審査のうえ、結果は2027年1月半ばにご連絡いたします。</div></div>
+      <div class="flow-step"><div class="step-num">STEP 3</div><div class="step-title">本申込のご案内</div><div class="step-text">内定された方へ、本申込のご案内を2027年2月にお送りします。</div></div>
+      <div class="flow-step"><div class="step-num">STEP 4</div><div class="step-title">2027年3月 始動</div><div class="step-text">関西・関東で毎月のイベントが始まります。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RECRUIT -->
+<section class="bg-green">
+  <div class="wrap recruit-box">
+    <div class="sec-head">
+      <div class="sec-eyebrow">FIRST RECRUITMENT</div>
+      <div class="sec-title">第一募集 事前登録受付中</div>
+    </div>
+    <p class="recruit-facts">
+      募集は<strong>関西・関東を中心に100名</strong>です。<br>
+      事前登録の締切は<strong>2027年1月10日（日）</strong>、審査結果は<strong>2027年1月半ば</strong>にご連絡いたします。
+    </p>
+    <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLScy8_MtNw0GPd28hDa8NFsM5yuaA4tcOXJ2Ux4GaMAbkubZMQ/viewform">事前登録フォームへ</a>
+    <p class="fineprint">※事前登録は入会をお約束するものではありません。正式な入会には、入会申請と運営による審査が必要です。</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <img class="f-logo" src="owners-logo-official-outline.png" alt="OWNERS GOLF CLUB">
+  <div class="f-name">合同会社ONE FOR DREAM</div>
+  <div class="f-note">OWNERS GOLF CLUB 運営事務局</div>
+</footer>
+
+</body>
+</html>
